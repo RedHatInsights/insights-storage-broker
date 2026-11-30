@@ -62,9 +62,19 @@ the container registry.
 ## librdkafka
 
 librdkafka is installed from the Hummingbird `librdkafka-devel` RPM (listed in
-`rpms.in.yaml`) in the builder stage, and its shared libraries are copied into
-the distroless runtime image. To pick up a newer librdkafka, regenerate the
-lockfile.
+`rpms.in.yaml`) in the builder stage so `confluent-kafka` builds against it.
+
+The runtime image is distroless (no shell, no package manager), so the builder
+installs `librdkafka`, `lz4-libs`, `cyrus-sasl-lib` and `libxcrypt` with
+`dnf5 --installroot` into an `/overlay` directory that starts with only the
+runtime image's rpmdb. dnf treats the base packages as already installed, so
+`/overlay` ends up with just the new packages' files plus the updated rpmdb, and
+is copied onto the runtime image as-is. That way the libraries are recorded in
+the runtime rpmdb and image scanners see them.
+
+`rpms.in.yaml` resolves against the runtime image (the Dockerfile's final
+stage), so anything the runtime image lacks is in the lockfile. To pick up a
+newer librdkafka, regenerate the lockfile.
 
 Ensure the librdkafka version is compatible with the `confluent-kafka` Python
 package version in `pyproject.toml` (librdkafka must be >= confluent-kafka

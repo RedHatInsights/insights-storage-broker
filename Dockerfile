@@ -1,3 +1,5 @@
+FROM registry.access.redhat.com/hi/python:3.14-fips@sha256:40c027552648a3c5c3048d28b706ac235ad691bc54ac97d85c70457500efbb0b AS runtime-base
+
 FROM registry.access.redhat.com/hi/python:3.14-fips-builder@sha256:33be274861dfdeafe6f7b643ca4c231dfa459e8af04cf1ff0de3de7fcbe2cd27 AS builder
 
 USER 0
@@ -11,17 +13,31 @@ COPY pyproject.toml pyproject.toml
 
 RUN python3 -m pip install --use-pep517 --no-binary confluent-kafka .
 
-# Stage only the runtime shared libraries owned by these RPMs so the distroless
-# runtime image gets exactly what librdkafka needs.
-RUN mkdir -p /runtime-libs && \
-    rpm -ql librdkafka lz4-libs cyrus-sasl-lib libxcrypt | \
-    grep '^/usr/lib64/' | \
-    xargs cp -a --parents -t /runtime-libs
+# The runtime image is distroless (no shell, no package manager), so install its
+# extra RPMs here. /overlay starts with only the runtime image's rpmdb, so dnf
+# treats the base packages as already installed. It writes just the new
+# packages' files plus the updated rpmdb, which are copied onto the runtime
+# image as-is. That keeps the libraries visible to image scanners.
+#
+# To add a runtime RPM: add it to this dnf5 install line and to
+# hermetic/rpms.in.yaml, then regenerate hermetic/rpms.lock.yaml.
+#
+# - tsflags=noscripts: the runtime image has no shell to run RPM scriptlets.
+# - rpmdb --rebuilddb: fold the rpmdb into a single rpmdb.sqlite, like the base.
+# - rm -rf: drop dnf's own logs, cache and state so they don't overwrite the
+#   base image's copies.
+COPY --from=runtime-base /usr/lib/sysimage/rpm /overlay/usr/lib/sysimage/rpm
+RUN dnf5 install -y --installroot=/overlay --use-host-config --nodocs \
+        --setopt=tsflags=noscripts \
+        librdkafka lz4-libs cyrus-sasl-lib libxcrypt && \
+    dnf5 clean all --installroot=/overlay --use-host-config && \
+    rpmdb --root /overlay --rebuilddb && \
+    rm -rf /overlay/var /overlay/run /overlay/usr/lib/sysimage/libdnf5 \
+        /overlay/usr/lib/sysimage/rpm/rpmdb.sqlite-*
 
-FROM registry.access.redhat.com/hi/python:3.14-fips@sha256:40c027552648a3c5c3048d28b706ac235ad691bc54ac97d85c70457500efbb0b
+FROM runtime-base
 
-COPY --from=builder /runtime-libs/ /
-COPY --from=builder /etc/ld.so.cache /etc/ld.so.cache
+COPY --from=builder /overlay/ /
 COPY --from=builder /usr/local/lib/ /usr/local/lib/
 COPY --from=builder /usr/local/lib64/ /usr/local/lib64/
 COPY --from=builder /usr/local/bin/ /usr/local/bin/
