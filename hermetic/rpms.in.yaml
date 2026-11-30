@@ -10,6 +10,7 @@ packages:
   - openssl-devel
   - cyrus-sasl-devel
   - libxcrypt
+  - librdkafka-devel
 
 arches:
   - x86_64

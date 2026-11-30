@@ -11,7 +11,6 @@ RPMs—are prefetched before the build starts.
 | `rpms.in.yaml` | Declares which RPM packages to prefetch and which repos to use |
 | `rpms.lock.yaml` | Lockfile with resolved RPM URLs and checksums (generated) |
 | `hummingbird.repo` | Yum repo definitions for Hummingbird (referenced by `rpms.in.yaml`) |
-| `librdkafka/` | Git submodule of [librdkafka](https://github.com/confluentinc/librdkafka) source, built from source in the Dockerfile |
 
 ## How It Works
 
@@ -60,19 +59,12 @@ podman run --rm \
 The auth.json mount is needed so skopeo can pull the base image metadata from
 the container registry.
 
-## Updating librdkafka
+## librdkafka
 
-librdkafka is vendored as a git submodule to avoid depending on external RPM
-repos that aren't EC-approved. To update:
-
-```bash
-cd hermetic/librdkafka
-git fetch --tags
-git checkout v<new-version>
-cd ../..
-git add hermetic/librdkafka
-git commit -m "Update librdkafka to v<new-version>"
-```
+librdkafka is installed from the Hummingbird `librdkafka-devel` RPM (listed in
+`rpms.in.yaml`) in the builder stage, and its shared libraries are copied into
+the distroless runtime image. To pick up a newer librdkafka, regenerate the
+lockfile.
 
 Ensure the librdkafka version is compatible with the `confluent-kafka` Python
 package version in `pyproject.toml` (librdkafka must be >= confluent-kafka
