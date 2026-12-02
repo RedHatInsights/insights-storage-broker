@@ -11,7 +11,6 @@ RPMs—are prefetched before the build starts.
 | `rpms.in.yaml` | Declares which RPM packages to prefetch and which repos to use |
 | `rpms.lock.yaml` | Lockfile with resolved RPM URLs and checksums (generated) |
 | `hummingbird.repo` | Yum repo definitions for Hummingbird (referenced by `rpms.in.yaml`) |
-| `librdkafka/` | Git submodule of [librdkafka](https://github.com/confluentinc/librdkafka) source, built from source in the Dockerfile |
 
 ## How It Works
 
@@ -60,19 +59,22 @@ podman run --rm \
 The auth.json mount is needed so skopeo can pull the base image metadata from
 the container registry.
 
-## Updating librdkafka
+## librdkafka
 
-librdkafka is vendored as a git submodule to avoid depending on external RPM
-repos that aren't EC-approved. To update:
+librdkafka is installed from the Hummingbird `librdkafka-devel` RPM (listed in
+`rpms.in.yaml`) in the builder stage so `confluent-kafka` builds against it.
 
-```bash
-cd hermetic/librdkafka
-git fetch --tags
-git checkout v<new-version>
-cd ../..
-git add hermetic/librdkafka
-git commit -m "Update librdkafka to v<new-version>"
-```
+The runtime image is distroless (no shell, no package manager), so the builder
+installs `librdkafka`, `lz4-libs`, `cyrus-sasl-lib` and `libxcrypt` with
+`dnf5 --installroot` into an `/overlay` directory that starts with only the
+runtime image's rpmdb. dnf treats the base packages as already installed, so
+`/overlay` ends up with just the new packages' files plus the updated rpmdb, and
+is copied onto the runtime image as-is. That way the libraries are recorded in
+the runtime rpmdb and image scanners see them.
+
+`rpms.in.yaml` resolves against the runtime image (the Dockerfile's final
+stage), so anything the runtime image lacks is in the lockfile. To pick up a
+newer librdkafka, regenerate the lockfile.
 
 Ensure the librdkafka version is compatible with the `confluent-kafka` Python
 package version in `pyproject.toml` (librdkafka must be >= confluent-kafka

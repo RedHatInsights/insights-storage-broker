@@ -18,6 +18,13 @@ arches:
     name: binutils
     evr: 2.46.1-1.4.hum1
     sourcerpm: binutils-2.46.1-1.4.hum1.src.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/c/cmake-filesystem-4.4.3-1.hum1.x86_64.rpm
+    repoid: public-hummingbird-x86_64-rpms
+    size: 34178
+    checksum: sha256:49d2e49c1a40f2726045027f8575666d464e22686224d4966b81b74401b33dd9
+    name: cmake-filesystem
+    evr: 4.4.3-1.hum1
+    sourcerpm: cmake-4.4.3-1.hum1.src.rpm
   - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/c/coreutils-9.12-1.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 1421510
@@ -277,6 +284,20 @@ arches:
     name: libpsl
     evr: 0.23.3-1.1.hum1
     sourcerpm: libpsl-0.23.3-1.1.hum1.src.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/librdkafka-2.16.0-0.1.hum1.x86_64.rpm
+    repoid: public-hummingbird-x86_64-rpms
+    size: 1122468
+    checksum: sha256:85a99790ff51c7ced8d319b53c37de8a115ecbe76407fb9e75f58457346fa306
+    name: librdkafka
+    evr: 2.16.0-0.1.hum1
+    sourcerpm: librdkafka-2.16.0-0.1.hum1.src.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/librdkafka-devel-2.16.0-0.1.hum1.x86_64.rpm
+    repoid: public-hummingbird-x86_64-rpms
+    size: 106547
+    checksum: sha256:cb25b6a7772976ffcd9e73380b708a09f9228b2377a05461b1039bc2f1a6652e
+    name: librdkafka-devel
+    evr: 2.16.0-0.1.hum1
+    sourcerpm: librdkafka-2.16.0-0.1.hum1.src.rpm
   - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libsmartcols-2.42.4-2.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 95645
@@ -340,6 +361,27 @@ arches:
     name: libxcrypt-devel
     evr: 4.5.2-8.hum1
     sourcerpm: libxcrypt-4.5.2-8.hum1.src.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libzstd-devel-1.6.0-1.hum1.x86_64.rpm
+    repoid: public-hummingbird-x86_64-rpms
+    size: 66153
+    checksum: sha256:e31ff89b4101bd3f59ac2d35f206b71ef394c935657a45ecfac5a418e559b42d
+    name: libzstd-devel
+    evr: 1.6.0-1.hum1
+    sourcerpm: zstd-1.6.0-1.hum1.src.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/lz4-devel-1.10.0-5.1.hum1.x86_64.rpm
+    repoid: public-hummingbird-x86_64-rpms
+    size: 39130
+    checksum: sha256:71066258e1ecab7f93201f103fa823583475cebb882741c4758f8f96400be851
+    name: lz4-devel
+    evr: 1.10.0-5.1.hum1
+    sourcerpm: lz4-1.10.0-5.1.hum1.src.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/lz4-libs-1.10.0-5.1.hum1.x86_64.rpm
+    repoid: public-hummingbird-x86_64-rpms
+    size: 88774
+    checksum: sha256:ddc5b47cb26065fbf35b926af0187c5a78e56506d8cadcf3d3f1f8806a2844a8
+    name: lz4-libs
+    evr: 1.10.0-5.1.hum1
+    sourcerpm: lz4-1.10.0-5.1.hum1.src.rpm
   - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/m/make-4.4.1-13.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 609113
@@ -431,5 +473,12 @@ arches:
     name: util-linux-core
     evr: 2.42.4-2.1.hum1
     sourcerpm: util-linux-2.42.4-2.1.hum1.src.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/z/zlib-ng-compat-devel-2.3.3-6.1.hum1.x86_64.rpm
+    repoid: public-hummingbird-x86_64-rpms
+    size: 43199
+    checksum: sha256:a564e2eb87e428c2eaa9a2c2b2df7f0a7c9cd255113a5ffce3584a5f1fcc44fb
+    name: zlib-ng-compat-devel
+    evr: 2.3.3-6.1.hum1
+    sourcerpm: zlib-ng-2.3.3-6.1.hum1.src.rpm
   source: []
   module_metadata: []

@@ -10,9 +10,14 @@ packages:
   - openssl-devel
   - cyrus-sasl-devel
   - libxcrypt
+  - librdkafka-devel
 
 arches:
   - x86_64
 
+# Resolve against the runtime image's rpmdb (the Dockerfile's final stage), not
+# the builder's. The builder installs librdkafka, lz4-libs, cyrus-sasl-lib and
+# libxcrypt on top of the runtime image's rpmdb, so anything the runtime image
+# lacks must be in the lockfile even if the builder image already has it.
 context:
   containerfile: ../Dockerfile
