@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/hi/python:3.14-fips-builder@sha256:269c96fc6668c11c7c62960f02fc505bfed476fa1e511801b13760a2c206017e AS builder
+FROM registry.access.redhat.com/hi/python:3.14-fips-builder@sha256:33be274861dfdeafe6f7b643ca4c231dfa459e8af04cf1ff0de3de7fcbe2cd27 AS builder
 
 USER 0
 
@@ -18,7 +18,7 @@ COPY pyproject.toml pyproject.toml
 
 RUN python3 -m pip install --use-pep517 .
 
-FROM registry.access.redhat.com/hi/python:3.14-fips@sha256:f376feb3485d3ad30d972c0545b12fe2dd44dcb029131ff99b38b075948af3e2
+FROM registry.access.redhat.com/hi/python:3.14-fips@sha256:40c027552648a3c5c3048d28b706ac235ad691bc54ac97d85c70457500efbb0b
 
 COPY --from=builder /usr/lib64/librdkafka* /usr/lib64/
 COPY --from=builder /usr/lib64/libsasl2* /usr/lib64/
