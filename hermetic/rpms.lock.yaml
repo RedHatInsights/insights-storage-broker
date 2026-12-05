@@ -452,6 +452,27 @@ arches:
     name: publicsuffix-list-dafsa
     evr: 20260624-2.1.hum1
     sourcerpm: publicsuffix-list-20260624-2.1.hum1.src.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/p/python-pip-wheel-26.3-1.hum1.noarch.rpm
+    repoid: public-hummingbird-x86_64-rpms
+    size: 1375972
+    checksum: sha256:1abea128dd56b6b4dd5be1c258c8d800d3fb47d57644e943b48d397edbe892b4
+    name: python-pip-wheel
+    evr: 26.3-1.hum1
+    sourcerpm: python-pip-26.3-1.hum1.src.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/p/python-unversioned-command-3.14.10-2.1.hum1.noarch.rpm
+    repoid: public-hummingbird-x86_64-rpms
+    size: 18397
+    checksum: sha256:97aa1cbe2566b27c99a31ebbac3ae75b095df66778337632ac89c65c3e6dd8e0
+    name: python-unversioned-command
+    evr: 3.14.10-2.1.hum1
+    sourcerpm: python3.14-3.14.10-2.1.hum1.src.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/p/python3-3.14.10-2.1.hum1.x86_64.rpm
+    repoid: public-hummingbird-x86_64-rpms
+    size: 36717
+    checksum: sha256:c92874925069e580f43c90bc8dcfb92b82947b3b7b6869436a6aea7a2a596186
+    name: python3
+    evr: 3.14.10-2.1.hum1
+    sourcerpm: python3.14-3.14.10-2.1.hum1.src.rpm
   - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/p/python3-devel-3.14.10-2.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 485018
@@ -459,6 +480,20 @@ arches:
     name: python3-devel
     evr: 3.14.10-2.1.hum1
     sourcerpm: python3.14-3.14.10-2.1.hum1.src.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/p/python3-libs-3.14.10-2.1.hum1.x86_64.rpm
+    repoid: public-hummingbird-x86_64-rpms
+    size: 10778832
+    checksum: sha256:e5a81fbd3c462b66dda1c880d92c2d9babde15692242b8d2b4f830ba4cade005
+    name: python3-libs
+    evr: 3.14.10-2.1.hum1
+    sourcerpm: python3.14-3.14.10-2.1.hum1.src.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/p/python3-pip-26.3-1.hum1.noarch.rpm
+    repoid: public-hummingbird-x86_64-rpms
+    size: 3201300
+    checksum: sha256:8d16eec80567af625c5ac9660a957d158bcadcd5d4307db6fda3635d961102c8
+    name: python3-pip
+    evr: 26.3-1.hum1
+    sourcerpm: python-pip-26.3-1.hum1.src.rpm
   - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/u/util-linux-2.42.4-2.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 1384908
