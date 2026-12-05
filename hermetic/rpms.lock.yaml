@@ -305,20 +305,20 @@ arches:
     name: libsmartcols
     evr: 2.42.4-2.1.hum1
     sourcerpm: util-linux-2.42.4-2.1.hum1.src.rpm
-  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libssh-0.12.2-1.1.hum1.x86_64.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libssh-0.12.2-2.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 307957
-    checksum: sha256:ff974c45fdc1e050df6416374212cb8d677520a4e44c62b586fb3bb72ad22252
+    size: 307966
+    checksum: sha256:f4ae60383fa5b6f16539f958509b67141211b1f92ad163ebabdea42da0d41975
     name: libssh
-    evr: 0.12.2-1.1.hum1
-    sourcerpm: libssh-0.12.2-1.1.hum1.src.rpm
-  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libssh-config-0.12.2-1.1.hum1.noarch.rpm
+    evr: 0.12.2-2.hum1
+    sourcerpm: libssh-0.12.2-2.hum1.src.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libssh-config-0.12.2-2.hum1.noarch.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 13783
-    checksum: sha256:849a36b8408181a4404944de0c3e5ed63335267489c66a0c8dde4b82f7d16c72
+    size: 13775
+    checksum: sha256:dfde80b8af3c4e664a4cc23f9e65c3c3f1241dfb0bcf242902b62383f31a4623
     name: libssh-config
-    evr: 0.12.2-1.1.hum1
-    sourcerpm: libssh-0.12.2-1.1.hum1.src.rpm
+    evr: 0.12.2-2.hum1
+    sourcerpm: libssh-0.12.2-2.hum1.src.rpm
   - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libstdc++-devel-16.2.1-3.3.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 6363272
@@ -410,13 +410,13 @@ arches:
     name: ngtcp2-crypto-ossl
     evr: 1.26.0-0.1.hum1
     sourcerpm: ngtcp2-1.26.0-0.1.hum1.src.rpm
-  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/o/openldap-2.6.16-1.hum1.x86_64.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/o/openldap-2.6.16-1.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 288182
-    checksum: sha256:41c69e2dafb3c0c930f1458e4e5bdcd0e555e032752812181a56d6a94305ce27
+    size: 288252
+    checksum: sha256:e8af549fdf1dc386ce5578d9078d1b15109302a06bc119b65f8775dfbcc7711e
     name: openldap
-    evr: 2.6.16-1.hum1
-    sourcerpm: openldap-2.6.16-1.hum1.src.rpm
+    evr: 2.6.16-1.1.hum1
+    sourcerpm: openldap-2.6.16-1.1.hum1.src.rpm
   - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/o/openssl-devel-3.5.10-0.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 4562483
