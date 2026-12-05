@@ -1,6 +1,6 @@
-FROM registry.access.redhat.com/hi/python:3.14-fips@sha256:547b423cf2f39b590d1097769bc31f2437fc02ad92a411120b453289f2191b0d AS runtime-base
+FROM registry.access.redhat.com/hi/python:3.15-fips@sha256:a6f1b54592ef7986739ed9dacc77eb5cdd007c4758b921ee5b91856afdf8a9cd AS runtime-base
 
-FROM registry.access.redhat.com/hi/python:3.14-fips-builder@sha256:a1d0cda09c0fd16602e8c80f92d1448889a8485ea96bcc531cab8f30033e4f33 AS builder
+FROM registry.access.redhat.com/hi/python:3.15-fips-builder@sha256:5158bbf08d06dcfbc78ea0506906e709a53ac767242baf965cfce86cc29d1266 AS builder
 
 USER 0
 
