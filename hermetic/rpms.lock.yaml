@@ -193,13 +193,13 @@ arches:
     name: libcom_err
     evr: 1.47.4-2.1.hum1
     sourcerpm: e2fsprogs-1.47.4-2.1.hum1.src.rpm
-  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libcurl-8.24.0-0.1.hum1.x86_64.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libcurl-8.24.0-1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 530801
-    checksum: sha256:001a0358e8974e694e0363076af709ce673581213dfcedb76904ef881e699020
+    size: 530792
+    checksum: sha256:2c20acd73f0b71641abfd1bd90b97ea88c7d85c9865824e9c6ec8fb0593053c9
     name: libcurl
-    evr: 8.24.0-0.1.hum1
-    sourcerpm: curl-8.24.0-0.1.hum1.src.rpm
+    evr: 8.24.0-1.hum1
+    sourcerpm: curl-8.24.0-1.hum1.src.rpm
   - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libevent-2.1.13-1.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 305421
