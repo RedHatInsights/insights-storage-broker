@@ -12,15 +12,15 @@ blinker==1.9.0 \
     --hash=sha256:b4ce2265a7abece45e7cc896e98dbebe6cead56bcf805a3d23136d145f5445bf \
     --hash=sha256:ba0efaa9080b619ff2f3459d1d500c57bddea4a6b424b60a91141db6fd2f08bc
     # via flask
-boto3==1.45.0 \
-    --hash=sha256:20f5ccf84e3d75503cd15ecd8a2a4406aed0b2afcacf6fa254c02ca91f8358c1 \
-    --hash=sha256:c21b47cb2a260b9cdd2d873c34c1ce068b2b007a5295017d7f60b579ebeda844
+boto3==1.45.1 \
+    --hash=sha256:ce56e9005d56212cfc99b19a19c762d4bf21cf2a282db3a9762d10acf3e2ea2c \
+    --hash=sha256:d8fbe5594a579a03c796b0639ee73186c625c7ed631b157294fce5aa7c1d5bc7
     # via
     #   insights-storage-broker (pyproject.toml)
     #   watchtower
-botocore==1.45.0 \
-    --hash=sha256:7e6e691d806f1e055689cd11a2933669ed2fc92ca1e531d9b837db0d44684a6b \
-    --hash=sha256:d959866a2b95c403766dbf6fc3be36f7d9c08cb05bdf400d90e5e3d7adff81f7
+botocore==1.45.1 \
+    --hash=sha256:d833853ec5bf8d2385d2dd5e322082503471c3061e3111bbb610cd42e6f041f8 \
+    --hash=sha256:f05c00d52dd393d1c7bebb7426c8ef27d2aed1136b31038600ec52eefdccdae4
     # via
     #   boto3
     #   s3transfer
@@ -264,9 +264,9 @@ markupsafe==3.0.4 \
     #   flask
     #   jinja2
     #   werkzeug
-prometheus-client==0.26.0 \
-    --hash=sha256:04a91bcf94e2cf74a44a1a874d651a2e853ed354b6e822f3b7487751465d5c2b \
-    --hash=sha256:fa93d06737aa02bacd05794768508bb97d2fbee28cb3bca04eaae92f0ca953d6
+prometheus-client==0.27.0 \
+    --hash=sha256:1698cdc725dec6256cc9e7080217907ac8dd6cc7fa580eefd11af72c9db10b78 \
+    --hash=sha256:31d444c2b0ede36066a749b48b81cd7ef7f9243a0b3a8a13834f1dd51ffb78d0
     # via insights-storage-broker (pyproject.toml)
 python-dateutil==2.9.0.post0 \
     --hash=sha256:37dd54208da7e1cd875388217d5e00ebd4179249f90fb72437e91a35459a0ad3 \
@@ -284,9 +284,9 @@ six==1.17.0 \
     --hash=sha256:4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274 \
     --hash=sha256:ff70335d468e7eb6ec65b95b99d3a2836546063f63acc5171de367e834932a81
     # via python-dateutil
-urllib3==2.8.0 \
-    --hash=sha256:0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3 \
-    --hash=sha256:63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63
+urllib3==2.8.1 \
+    --hash=sha256:12e17a1ecf5a4b92c85b50e43c624b039033bf0ffadb98f77cd8e53fa57b0435 \
+    --hash=sha256:e7d3300530d62cdca7358781619e2d9ec169098e948ec0a2c5bef45b652f6b95
     # via botocore
 watchtower==3.4.0 \
     --hash=sha256:5eac65cbf2a7350bb43c3518485230a6135ed7dec7ccb88468828d68ab9fea26 \
