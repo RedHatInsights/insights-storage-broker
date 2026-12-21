@@ -102,13 +102,13 @@ arches:
     name: gcc-c++
     evr: 16.2.1-3.3.hum1
     sourcerpm: gcc-16.2.1-3.3.hum1.src.rpm
-  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/g/glibc-devel-2.43-9.7.hum1.x86_64.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/g/glibc-devel-2.43-10.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 675627
-    checksum: sha256:3b22f5dd827a548e31be15d2771aa98d5b341322973a8fa8d970a34c59da39e3
+    size: 678568
+    checksum: sha256:2084edf961047b85ed508fbff94bac899d1983a49383b41c8cccd990ee74d90b
     name: glibc-devel
-    evr: 2.43-9.7.hum1
-    sourcerpm: glibc-2.43-9.7.hum1.src.rpm
+    evr: 2.43-10.hum1
+    sourcerpm: glibc-2.43-10.hum1.src.rpm
   - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/g/gmp-6.3.0-6.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 336393
@@ -151,13 +151,13 @@ arches:
     name: keyutils-libs
     evr: 1.6.3-8.1.hum1
     sourcerpm: keyutils-1.6.3-8.1.hum1.src.rpm
-  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/k/krb5-libs-1.22.3-1.1.hum1.x86_64.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/k/krb5-libs-1.22.4-1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 835189
-    checksum: sha256:947f698ad92af473bc5789bc98b8229f59f1fcad263664c2feb90b9c38370754
+    size: 836091
+    checksum: sha256:5af74fe94aaa1499c75367d00a4b14fdbdbe9daf27e23d501d5d02c36a010b0f
     name: krb5-libs
-    evr: 1.22.3-1.1.hum1
-    sourcerpm: krb5-1.22.3-1.1.hum1.src.rpm
+    evr: 1.22.4-1.hum1
+    sourcerpm: krb5-1.22.4-1.hum1.src.rpm
   - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libatomic-16.2.1-3.3.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 66630
@@ -186,13 +186,13 @@ arches:
     name: libcbor
     evr: 0.15.1-1.hum1
     sourcerpm: libcbor-0.15.1-1.hum1.src.rpm
-  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libcom_err-1.47.4-2.1.hum1.x86_64.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libcom_err-1.47.4-3.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 33510
-    checksum: sha256:d73ba996869555cf9b30efeac5def28c325cdca7b6019ccd2d6f91060a8ecb2b
+    size: 33119
+    checksum: sha256:630fef046809cd088dd30b4c7fe6e9a857f92f1861b7dcdfb8fdd9a53b03684e
     name: libcom_err
-    evr: 1.47.4-2.1.hum1
-    sourcerpm: e2fsprogs-1.47.4-2.1.hum1.src.rpm
+    evr: 1.47.4-3.hum1
+    sourcerpm: e2fsprogs-1.47.4-3.hum1.src.rpm
   - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libcurl-8.24.0-1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 530792
@@ -326,13 +326,13 @@ arches:
     name: libstdc++-devel
     evr: 16.2.1-3.3.hum1
     sourcerpm: gcc-16.2.1-3.3.hum1.src.rpm
-  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libtool-ltdl-2.6.2-2.hum1.x86_64.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libtool-ltdl-2.6.2-3.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 42669
-    checksum: sha256:813dc9e811a4ceb70104472fea3083210b2a88995c52dea5f66903faad6392ea
+    size: 42645
+    checksum: sha256:83c4e30e8e1cf9d48eedca15b6cc57bd2539a564ae9a946c45afbd5d39b067fd
     name: libtool-ltdl
-    evr: 2.6.2-2.hum1
-    sourcerpm: libtool-2.6.2-2.hum1.src.rpm
+    evr: 2.6.2-3.hum1
+    sourcerpm: libtool-2.6.2-3.hum1.src.rpm
   - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libunistring-1.5-0.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 635736
@@ -396,20 +396,20 @@ arches:
     name: mpfr
     evr: 4.2.2-4.1.hum1
     sourcerpm: mpfr-4.2.2-4.1.hum1.src.rpm
-  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/n/ngtcp2-1.26.0-1.hum1.x86_64.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/n/ngtcp2-1.27.0-0.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 185088
-    checksum: sha256:e5bad4fbae5868eca79ac8dbe19dbbba1d782940a317b5711851cd8115719e6f
+    size: 190443
+    checksum: sha256:fea5d6c50b4c717b03aa7fd6af088d0eadac8d43b3892bbe88711bc96f7d9088
     name: ngtcp2
-    evr: 1.26.0-1.hum1
-    sourcerpm: ngtcp2-1.26.0-1.hum1.src.rpm
-  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/n/ngtcp2-crypto-ossl-1.26.0-1.hum1.x86_64.rpm
+    evr: 1.27.0-0.1.hum1
+    sourcerpm: ngtcp2-1.27.0-0.1.hum1.src.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/n/ngtcp2-crypto-ossl-1.27.0-0.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 33753
-    checksum: sha256:8994e4966320b01a5507de7979ecc6bbce014384b7d4a30182da378bbf7cd3d0
+    size: 33917
+    checksum: sha256:107fe213beb4001894c16b58c090d085cf4e10434f0e27491857afea5a067946
     name: ngtcp2-crypto-ossl
-    evr: 1.26.0-1.hum1
-    sourcerpm: ngtcp2-1.26.0-1.hum1.src.rpm
+    evr: 1.27.0-0.1.hum1
+    sourcerpm: ngtcp2-1.27.0-0.1.hum1.src.rpm
   - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/o/openldap-2.6.16-1.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 288252
@@ -445,20 +445,20 @@ arches:
     name: pkgconf-pkg-config
     evr: 2.5.1-2.1.hum1
     sourcerpm: pkgconf-2.5.1-2.1.hum1.src.rpm
-  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/p/publicsuffix-list-dafsa-20260624-2.1.hum1.noarch.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/p/publicsuffix-list-dafsa-20261213-1.hum1.noarch.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 67841
-    checksum: sha256:2e118c20f143a368d7a2368e0f6d56000223f2bccffa1eca31aed565e87bc3ea
+    size: 69741
+    checksum: sha256:958830685327ce132414ecfb23f7c748280bf153d62812725f30cb3ad00bfc73
     name: publicsuffix-list-dafsa
-    evr: 20260624-2.1.hum1
-    sourcerpm: publicsuffix-list-20260624-2.1.hum1.src.rpm
-  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/p/python3-devel-3.14.10-2.2.hum1.x86_64.rpm
+    evr: 20261213-1.hum1
+    sourcerpm: publicsuffix-list-20261213-1.hum1.src.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/p/python3-devel-3.14.11-1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 485026
-    checksum: sha256:15dedb7d5dac9482dab59c1637136c356a0dd0abbffab64d9a3990894ba637eb
+    size: 484932
+    checksum: sha256:3488505673e58965ab70c28836fdd671f1a49ec7e0c4a91812f70b4dd9da3bee
     name: python3-devel
-    evr: 3.14.10-2.2.hum1
-    sourcerpm: python3.14-3.14.10-2.2.hum1.src.rpm
+    evr: 3.14.11-1.hum1
+    sourcerpm: python3.14-3.14.11-1.hum1.src.rpm
   - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/u/util-linux-2.42.4-2.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 1384908
