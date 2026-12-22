@@ -137,13 +137,13 @@ arches:
     name: json-c
     evr: 0.18-9.1.hum1
     sourcerpm: json-c-0.18-9.1.hum1.src.rpm
-  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/k/kernel-headers-7.3.0-65.hum1.x86_64.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/k/kernel-headers-7.4.0-59.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 1922779
-    checksum: sha256:3f0b6ccd52d95f876c615c0d571c23fd32f780b61ef29de51b0b20281a19ddec
+    size: 1939417
+    checksum: sha256:64cd39b7804d9040e1c2bc96607d79a0088d6a69af7ccc6320a12c0e01b20cc0
     name: kernel-headers
-    evr: 7.3.0-65.hum1
-    sourcerpm: kernel-headers-7.3.0-65.hum1.src.rpm
+    evr: 7.4.0-59.hum1
+    sourcerpm: kernel-headers-7.4.0-59.hum1.src.rpm
   - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/k/keyutils-libs-1.6.3-8.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 38581
@@ -256,20 +256,20 @@ arches:
     name: libmpc
     evr: 1.4.1-2.1.hum1
     sourcerpm: libmpc-1.4.1-2.1.hum1.src.rpm
-  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libnghttp2-1.71.0-1.hum1.x86_64.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libnghttp2-1.72.0-0.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 86516
-    checksum: sha256:79dae8318510f275c9341dd3aa34b6dcd755190ce8f81e935861f010ef869f62
+    size: 88252
+    checksum: sha256:31d84b1d0225c8d33f5f929e10b6b1001acc612e7a9e0c8f75b14b3c360b5c94
     name: libnghttp2
-    evr: 1.71.0-1.hum1
-    sourcerpm: nghttp2-1.71.0-1.hum1.src.rpm
-  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libnghttp3-1.19.0-1.hum1.x86_64.rpm
+    evr: 1.72.0-0.1.hum1
+    sourcerpm: nghttp2-1.72.0-0.1.hum1.src.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libnghttp3-1.20.0-1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 82557
-    checksum: sha256:852ec6c57638b224be675d7bfe59dd776af549188267adb1a5b9edefeb5e6202
+    size: 85881
+    checksum: sha256:b0ff7434d267890fb5cd239902492a19422c7e7263c9938cc116bb9f1751fbaf
     name: libnghttp3
-    evr: 1.19.0-1.hum1
-    sourcerpm: nghttp3-1.19.0-1.hum1.src.rpm
+    evr: 1.20.0-1.hum1
+    sourcerpm: nghttp3-1.20.0-1.hum1.src.rpm
   - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libpkgconf-2.5.1-2.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 50028
