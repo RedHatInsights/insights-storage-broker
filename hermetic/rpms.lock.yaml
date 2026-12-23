@@ -102,13 +102,13 @@ arches:
     name: gcc-c++
     evr: 16.2.1-3.3.hum1
     sourcerpm: gcc-16.2.1-3.3.hum1.src.rpm
-  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/g/glibc-devel-2.43-10.hum1.x86_64.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/g/glibc-devel-2.43-10.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 678568
-    checksum: sha256:2084edf961047b85ed508fbff94bac899d1983a49383b41c8cccd990ee74d90b
+    size: 678540
+    checksum: sha256:aae21f0392ca1cd4de322084c5a34e187ded259f2771a1913316ad59d03e9223
     name: glibc-devel
-    evr: 2.43-10.hum1
-    sourcerpm: glibc-2.43-10.hum1.src.rpm
+    evr: 2.43-10.1.hum1
+    sourcerpm: glibc-2.43-10.1.hum1.src.rpm
   - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/g/gmp-6.3.0-6.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 336393
@@ -284,20 +284,20 @@ arches:
     name: libpsl
     evr: 0.23.3-1.1.hum1
     sourcerpm: libpsl-0.23.3-1.1.hum1.src.rpm
-  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/librdkafka-2.16.0-0.1.hum1.x86_64.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/librdkafka-2.16.0-1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 1122468
-    checksum: sha256:85a99790ff51c7ced8d319b53c37de8a115ecbe76407fb9e75f58457346fa306
+    size: 1121134
+    checksum: sha256:6df091b1210181281df0d17139c4cb8061700909db87e73498d5944aee65fd65
     name: librdkafka
-    evr: 2.16.0-0.1.hum1
-    sourcerpm: librdkafka-2.16.0-0.1.hum1.src.rpm
-  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/librdkafka-devel-2.16.0-0.1.hum1.x86_64.rpm
+    evr: 2.16.0-1.hum1
+    sourcerpm: librdkafka-2.16.0-1.hum1.src.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/librdkafka-devel-2.16.0-1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 106547
-    checksum: sha256:cb25b6a7772976ffcd9e73380b708a09f9228b2377a05461b1039bc2f1a6652e
+    size: 105625
+    checksum: sha256:43f1bfe04daad9e9326580de9523f5cea5d1bab071f603e2cfa37a3db264b7c9
     name: librdkafka-devel
-    evr: 2.16.0-0.1.hum1
-    sourcerpm: librdkafka-2.16.0-0.1.hum1.src.rpm
+    evr: 2.16.0-1.hum1
+    sourcerpm: librdkafka-2.16.0-1.hum1.src.rpm
   - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libsmartcols-2.42.4-2.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 95645
