@@ -417,13 +417,13 @@ arches:
     name: openldap
     evr: 2.6.16-1.1.hum1
     sourcerpm: openldap-2.6.16-1.1.hum1.src.rpm
-  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/o/openssl-devel-3.5.10-0.1.hum1.x86_64.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/o/openssl-devel-3.5.10-0.2.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 4562483
-    checksum: sha256:55d2343c82e6a3c9f93f34ce051a1f9fbec1865253f7f53a461f9528b71c440d
+    size: 4562379
+    checksum: sha256:653247778e9873d188edfe0ec5a237856f604749e1dd9ab406f9d53651ef6fc6
     name: openssl-devel
-    evr: 1:3.5.10-0.1.hum1
-    sourcerpm: openssl-3.5.10-0.1.hum1.src.rpm
+    evr: 1:3.5.10-0.2.hum1
+    sourcerpm: openssl-3.5.10-0.2.hum1.src.rpm
   - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/p/pkgconf-2.5.1-2.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 57459
@@ -473,12 +473,12 @@ arches:
     name: util-linux-core
     evr: 2.42.4-2.1.hum1
     sourcerpm: util-linux-2.42.4-2.1.hum1.src.rpm
-  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/z/zlib-ng-compat-devel-2.3.3-6.1.hum1.x86_64.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/z/zlib-ng-compat-devel-2.3.3-7.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 43199
-    checksum: sha256:a564e2eb87e428c2eaa9a2c2b2df7f0a7c9cd255113a5ffce3584a5f1fcc44fb
+    size: 43188
+    checksum: sha256:243f203f0cb14367f92e65b35d4c79a6b0f84827017dae0d6b33d40d9d96d8a8
     name: zlib-ng-compat-devel
-    evr: 2.3.3-6.1.hum1
-    sourcerpm: zlib-ng-2.3.3-6.1.hum1.src.rpm
+    evr: 2.3.3-7.hum1
+    sourcerpm: zlib-ng-2.3.3-7.hum1.src.rpm
   source: []
   module_metadata: []
