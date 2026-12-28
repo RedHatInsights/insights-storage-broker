@@ -396,20 +396,20 @@ arches:
     name: mpfr
     evr: 4.2.2-4.1.hum1
     sourcerpm: mpfr-4.2.2-4.1.hum1.src.rpm
-  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/n/ngtcp2-1.27.0-0.1.hum1.x86_64.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/n/ngtcp2-1.27.1-0.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 190443
-    checksum: sha256:fea5d6c50b4c717b03aa7fd6af088d0eadac8d43b3892bbe88711bc96f7d9088
+    size: 190458
+    checksum: sha256:f08b1a67192ef4a9c59426a8dc641618a46b01b6a219302ab9981d00ce95c058
     name: ngtcp2
-    evr: 1.27.0-0.1.hum1
-    sourcerpm: ngtcp2-1.27.0-0.1.hum1.src.rpm
-  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/n/ngtcp2-crypto-ossl-1.27.0-0.1.hum1.x86_64.rpm
+    evr: 1.27.1-0.1.hum1
+    sourcerpm: ngtcp2-1.27.1-0.1.hum1.src.rpm
+  - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/n/ngtcp2-crypto-ossl-1.27.1-0.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 33917
-    checksum: sha256:107fe213beb4001894c16b58c090d085cf4e10434f0e27491857afea5a067946
+    size: 33904
+    checksum: sha256:3f2f1db7a4c356490ec3b7e9e7ee74bc74d6dc740ec56a6a273f83c3c80d1393
     name: ngtcp2-crypto-ossl
-    evr: 1.27.0-0.1.hum1
-    sourcerpm: ngtcp2-1.27.0-0.1.hum1.src.rpm
+    evr: 1.27.1-0.1.hum1
+    sourcerpm: ngtcp2-1.27.1-0.1.hum1.src.rpm
   - url: https://koji-s3-cache.hummingbird-project.io/packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/o/openldap-2.6.16-1.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 288252
